@@ -9,9 +9,9 @@ It is repository for file Store bot: [@FileStoresDLRobot](https://t.me/FileStore
 
 How to create bot?
 1. Create bot with [@BotFather](https://telegram.me/BotFather) and take Secret Token
-2. Install [Bot Buisness App](https://play.google.com/store/apps/details?id=bb_app.com.bots.business) and Login your account 
+2. Install [bot buisness mobile](https://play.google.com/store/apps/details?id=bb_app.com.bots.business) or open [web version](https://app.bots.business/login/sign-up) and login your account 
 3. Create bot in App and add Secret Token
-4. Add Public Key from App as [Deploy key](https://developer.github.com/v3/guides/managing-deploy-keys/#deploy-keys) with read access (and write access for bot exporting if you need it)
+4. Add Public Key from app as [Deploy key](https://developer.github.com/v3/guides/managing-deploy-keys/#deploy-keys) with read access (and write access for bot exporting if you need it)
 5. Do import for this git repo
 
 ## Command description
