@@ -9,7 +9,7 @@ It is repository for file Store bot: [@FileStoresDLRobot](https://t.me/FileStore
 
 How to create bot?
 1. Create bot with [@BotFather](https://telegram.me/BotFather) and take Secret Token
-2. Install [bot buisness mobile](https://play.google.com/store/apps/details?id=bb_app.com.bots.business) or open [web version](https://app.bots.business/login/sign-up) and login your account 
+2. Install [bot business mobile](https://play.google.com/store/apps/details?id=bb_app.com.bots.business) or open [web version](https://app.bots.business/login/sign-up) and login your account 
 3. Create bot in App and add Secret Token
 4. Do import for this git repo
 
@@ -20,6 +20,7 @@ File Store Bot Commands:
     upload - Upload multiple files
     myfiles - Get my files
     deletefiles - Delete your files
+    about - Bot about
     deleteuserfiles - Delete users files [Admin only]
     command - Set bot command [Admin only]
     ban - Ban users [Admin only]
